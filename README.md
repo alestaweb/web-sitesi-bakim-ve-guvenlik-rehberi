@@ -16,6 +16,8 @@ hizmetini kullanırsanız kullanın sorulması gereken sorular burada.
 
 Hazırlayan: [Alesta WEB](https://alestaweb.com) — haber yazılımı, adisyon ve web yazılımı geliştiricisi.
 
+Son güncelleme: 2026-11-23
+
 ---
 
 ## İçindekiler
@@ -39,6 +41,7 @@ Hazırlayan: [Alesta WEB](https://alestaweb.com) — haber yazılımı, adisyon 
 17. Sessizce yanlış giden 12 şey
 18. 20 maddelik kontrol listesi
 19. İlgili rehberler ve resmî kaynaklar
+20. Makaleler
 
 ---
 
@@ -296,6 +299,8 @@ girince başka yere yönlendirildim" şikâyeti ya da barındırma hizmetinden b
 7. **Temiz yedekten dönmek gerekiyorsa** olaydan önceki bir tarihi seçin ve yamayı uygulamadan siteyi açmayın.
 8. **Kişisel veri etkilendiyse** bir sonraki bölüme bakın.
 
+Saat saat ayrıntılı anlatım: [Siteniz hacklendiğinde ilk 24 saat: adım adım](docs/site-hacklendiginde-ilk-24-saat.md)
+
 ## 16. KVKK açısından bakım
 
 Bakım yalnız teknik bir iş değil; kişisel veri işleyen her site için hukuki bir yükümlülüğün de parçası.
@@ -381,6 +386,10 @@ deposuna bakın. Bu bölüm hukuki görüş değildir.
 - **CISA — Bilinen istismar edilen açıklar kataloğu** — https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 - **OWASP Top 10** — https://owasp.org/www-project-top-ten/
 - **Let's Encrypt — 64 günlük sertifika takvimi** — https://letsencrypt.org/2026/10/07/64-day-certs.html
+
+## 20. Makaleler
+
+- [Siteniz hacklendiğinde ilk 24 saat: adım adım](docs/site-hacklendiginde-ilk-24-saat.md) — fark ettiğiniz andan bildirimlere kadar 21 adım ve kontrol listesi
 
 ---
 
