@@ -16,7 +16,7 @@ hizmetini kullanırsanız kullanın sorulması gereken sorular burada.
 
 Hazırlayan: [Alesta WEB](https://alestaweb.com) — haber yazılımı, adisyon ve web yazılımı geliştiricisi.
 
-Son güncelleme: 2026-11-23
+Son güncelleme: 2026-12-09
 
 ---
 
@@ -389,6 +389,7 @@ deposuna bakın. Bu bölüm hukuki görüş değildir.
 
 ## 20. Makaleler
 
+- [İletişim formuna gelen spam: işe yarayan yöntemler ve 12 sık hata](docs/iletisim-formunda-spam-12-hata.md) — filtreleme yöntemleri ve gerçek mesajı kaçırmamak
 - [Siteniz hacklendiğinde ilk 24 saat: adım adım](docs/site-hacklendiginde-ilk-24-saat.md) — fark ettiğiniz andan bildirimlere kadar 21 adım ve kontrol listesi
 
 ---
