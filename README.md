@@ -16,7 +16,7 @@ hizmetini kullanırsanız kullanın sorulması gereken sorular burada.
 
 Hazırlayan: [Alesta WEB](https://alestaweb.com) — haber yazılımı, adisyon ve web yazılımı geliştiricisi.
 
-Son güncelleme: 2026-12-21
+Son güncelleme: 2026-12-23
 
 ---
 
@@ -389,6 +389,7 @@ deposuna bakın. Bu bölüm hukuki görüş değildir.
 
 ## 20. Makaleler
 
+- [Yönetici hesapları ve yetki temizliği: site sahipleri için 12 sık hata](docs/yonetici-hesaplari-ve-yetki-temizligi-12-hata.md) — ayrılan kişi, ortak hesap, iki adımlı doğrulama ve üç aylık denetim
 - [Sitenizdeki dosya yükleme alanları: 12 sık hata ve doğrusu](docs/dosya-yukleme-12-hata.md) — izinli türler, dosya adı, boyut ve kayıt yeri
 - [Site yazılımı ve eklenti güncellemeleri: güvenli sıra ve 12 sık hata](docs/site-guncellemeleri-12-hata.md) — yedek, tek tek güncelleme, test ve kayıt
 - [SSL sertifikası ve HTTPS: site sahiplerinin sık yaptığı 12 hata](docs/ssl-sertifikasi-ve-https-12-hata.md) — yenileme, yönlendirme, karışık içerik ve HSTS
